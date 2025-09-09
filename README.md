@@ -194,24 +194,6 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 4. Push to the branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Flutter team for the amazing framework
-- The open-source community for various packages used
-- Design inspiration from modern habit tracking apps
-
-## 📞 Support
-
-If you encounter any issues or have questions, please:
-
-1. Check the [Issues](https://github.com/BimRochee/HabitTracker/issues) page
-2. Create a new issue with detailed information
-3. Contact the maintainers
-
 ---
 
 **Happy Habit Building! 🎯✨**
